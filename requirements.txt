@@ -1,0 +1,7 @@
+torch==2.11.0
+transformers==5.15.1
+tokenizers==0.22.2
+safetensors==0.8.0
+numpy==2.2.6
+PyMuPDF==1.27.2.3
+matplotlib==3.10.8
